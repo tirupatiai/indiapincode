@@ -1,0 +1,7 @@
+{
+  "name": "IndiaPincode Hub",
+  "description": "A professional and comprehensive Indian Pincode directory with advanced search, district-wise browsing, and detailed postal information.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
